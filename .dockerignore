@@ -1,0 +1,15 @@
+**
+!requirements.txt
+!api/
+!api/*.py
+!src/
+!src/**/
+!src/**/*.py
+!dashboard/
+!dashboard/*.py
+!.streamlit/
+!.streamlit/config.toml
+!models/
+!models/machine_failure_rf_v2.joblib
+!examples/
+!examples/*

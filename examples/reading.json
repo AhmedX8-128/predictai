@@ -1,0 +1,9 @@
+{
+  "machine_id": "M-002",
+  "product_type": "L",
+  "air_temperature_k": 303.8,
+  "process_temperature_k": 313.1,
+  "rotational_speed_rpm": 1256,
+  "torque_nm": 58.7,
+  "tool_wear_min": 213
+}
